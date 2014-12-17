@@ -1,3 +1,5 @@
+If `box_url` is not set on the driver, ensure that the smartos box is locally installed via `vagrant box add`.
+
 ## Example .kitchen.yml
 
 ```yaml
