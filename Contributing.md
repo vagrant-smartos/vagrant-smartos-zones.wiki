@@ -28,8 +28,7 @@ submit a pull request, you should:
 
 If the project maintainers are extremely busy (we all have very busy personal and
 professional lives), we will do our best to rebase your pull request in the event
-that other commits make their way onto master before your pull request is reviewed.
-We may ask you to rebase again, however.
+that other commits make their way onto master. We may ask you to rebase again, however.
 
 ## Pull request vs committing to master
 
