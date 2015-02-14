@@ -1,3 +1,7 @@
+Please start a contribution by filing an issue. Doing so will help start communication, to
+ensure that the contribution is not already being worked on and that it will fit into the
+project.
+
 1. Fork it ( https://github.com/vagrant-smartos/vagrant-smartos-zones/fork )
 2. Create your feature branch (`git checkout -b my-new-feature`)
 3. Commit your changes (`git commit -am 'Add some feature'`)
@@ -6,6 +10,17 @@
 
 When creating a new Pull Request, `/cc @sax` in the notes to make sure
 I get an email about it.
+
+## Thank you!
+
+You are a fantastic individual and you have done us a great favor by contributing
+new functionality.
+
+Hopefully we will be able to merge your pull request post-haste. If none of us is
+available to do so, please accept our apologies, and feel free to remind us by commenting
+on issue after a week or two. If for some reason your pull request is not considered 
+merge-able, we'll use the comments on the pull request to communicate why, and decide on
+the next course of action.
 
 ## Versioning
 
