@@ -8,9 +8,6 @@ project.
 4. Push to the branch (`git push origin my-new-feature`)
 5. Create new Pull Request
 
-When creating a new Pull Request, `/cc @sax` in the notes to make sure
-I get an email about it.
-
 ## Thank you!
 
 You are a fantastic individual and you have done us a great favor by contributing
