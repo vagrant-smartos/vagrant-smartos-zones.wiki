@@ -24,7 +24,7 @@ is that if new commits are made/merged into origin/master before you are able to
 submit a pull request, you should:
 
 1. `git rebase origin/master` into your branch
-2. `git push --force your-fork your-branch
+2. `git push --force your-fork your-branch`
 
 If the project maintainers are extremely busy (we all have very busy personal and
 professional lives), we will do our best to rebase your pull request in the event
