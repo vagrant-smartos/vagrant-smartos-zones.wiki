@@ -22,6 +22,7 @@ maintainers and is not directly tied to individual pull requests.
 Pull requests should be able to be merged with a git fast-forward. What this means
 is that if new commits are made/merged into origin/master before you are able to
 submit a pull request, you should:
+
 1. `git rebase origin/master` into your branch
 2. `git push --force your-fork your-branch
 
